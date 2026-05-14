@@ -1,0 +1,27 @@
+# NewsBot — Python dependencies
+# Install with: pip install -r requirements.txt
+
+# ── Web / HTTP ────────────────────────────────────────────────
+feedparser>=6.0.11
+httpx>=0.27.0
+
+# ── Database ──────────────────────────────────────────────────
+SQLAlchemy>=2.0.30
+# SQLite is built into Python — no extra driver needed.
+# Uncomment below to use PostgreSQL instead:
+# psycopg2-binary>=2.9.9
+
+# ── OpenAI ───────────────────────────────────────────────────
+openai>=1.30.0
+
+# ── Telegram ─────────────────────────────────────────────────
+python-telegram-bot>=20.8
+
+# ── Scheduler ────────────────────────────────────────────────
+APScheduler>=3.10.4
+
+# ── Environment ──────────────────────────────────────────────
+python-dotenv>=1.0.1
+
+# ── Numerics ─────────────────────────────────────────────────
+numpy>=1.26.0
